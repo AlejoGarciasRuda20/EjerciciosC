@@ -1,0 +1,2 @@
+# EjerciciosC
+TP3_Algoritmosyparadigmas
